@@ -47,7 +47,6 @@ RISK_TIERS = [
     },
 ]
 
-
 def assign_risk_tier(prob):
     for tier_info in RISK_TIERS:
         if tier_info["min"] <= prob < tier_info["max"]:
