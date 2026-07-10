@@ -1,4 +1,4 @@
-# Proactive Retention Engine using ML
+# ChurnGuard
 
 > Predict customer churn before it happens — with SHAP explanations and real business ROI simulation.
 
@@ -9,7 +9,7 @@
 ## Project Structure
 
 ```
-proactive-retention-engine/
+ChurnGuard/
 │
 ├── evaluate.ipynb        # Full training pipeline
 ├── evaluate.py           # Helper functions used by app.py
